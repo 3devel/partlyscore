@@ -1,0 +1,7 @@
+Caratteri inclusi in questa cartella, entrambi distribuiti con licenza SIL Open Font License 1.1
+(https://openfontlicense.org):
+
+- Cormorant Garamond — Copyright 2015 The Cormorant Project Authors (github.com/CatharsisFonts/Cormorant)
+- Inter — Copyright 2016 The Inter Project Authors (github.com/rsms/inter)
+
+Sottoinsieme latin scaricato da Google Fonts il 03-12-2026 e servito in locale (nessuna richiesta a server di terzi).
