@@ -1,0 +1,57 @@
+@font-face { font-family: "Cormorant Garamond"; font-style: normal; font-weight: 500 600; font-display: swap; src: url(fonts/cormorant-garamond.woff2) format("woff2"); }
+@font-face { font-family: "Inter"; font-style: normal; font-weight: 400 500; font-display: swap; src: url(fonts/inter.woff2) format("woff2"); }
+
+:root {
+  --bg: #1c1c1e;
+  --surface: #2c2c2e;
+  --separator: #48484a;
+  --text: #f2f1ee;
+  --text-2: #a8a6a1;
+  --accent: #8b1a2c;
+  --accent-fg: #d4707f;
+  --display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --body: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; background: var(--bg); color: var(--text);
+  font: 400 1rem/1.65 var(--body); -webkit-font-smoothing: antialiased;
+}
+.top, main, .bottom { max-width: 760px; margin: 0 auto; padding: 0 20px; }
+.top { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 20px; padding-bottom: 20px; border-bottom: 1px solid var(--separator); }
+.brand { display: inline-flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font: 600 1.5rem/1 var(--display); }
+.mark { width: 32px; height: 32px; border-radius: 8px; background: var(--accent); color: #fff; display: grid; place-items: center; font: 500 27px/1 var(--display); padding-bottom: 5px; }
+.top nav { font-size: .9375rem; color: var(--text-2); }
+article { padding: 8px 0 40px; }
+article + article { border-top: 1px solid var(--separator); }
+h1 { font: 600 clamp(2rem, 6vw, 2.75rem)/1.1 var(--display); margin: 32px 0 8px; }
+h2 { font: 600 1.5rem/1.2 var(--display); margin: 32px 0 8px; }
+.meta { color: var(--text-2); margin-top: 0; font-size: .9375rem; }
+p, li { color: var(--text); }
+strong { font-weight: 500; color: #fff; }
+ol, ul { padding-left: 1.4em; }
+li { margin: 4px 0; }
+code { font-size: .9em; background: var(--surface); padding: 1px 5px; border-radius: 4px; }
+table { width: 100%; border-collapse: collapse; margin: 12px 0; font-size: .9375rem; }
+th, td { text-align: left; vertical-align: top; padding: 10px 10px 10px 0; border-bottom: 1px solid var(--separator); }
+th { color: var(--text-2); font-weight: 500; }
+a { color: var(--accent-fg); text-underline-offset: 3px; }
+a:focus-visible { outline: 2px solid var(--accent-fg); outline-offset: 2px; border-radius: 2px; }
+.bottom { padding-top: 20px; padding-bottom: 32px; border-top: 1px solid var(--separator); color: var(--text-2); font-size: .9375rem; }
+@media (max-width: 560px) {
+  table, thead, tbody, tr, th, td { display: block; }
+  thead { display: none; }
+  tr { padding: 10px 0; border-bottom: 1px solid var(--separator); }
+  td { border: 0; padding: 2px 0; }
+  td:first-child { font-weight: 500; }
+  td + td::before { color: var(--text-2); }
+  .dati td:nth-child(2):lang(it)::before { content: "Finalità: "; }
+  .dati td:nth-child(3):lang(it)::before { content: "Conservazione: "; }
+  .dati td:nth-child(2):lang(en)::before { content: "Purpose: "; }
+  .dati td:nth-child(3):lang(en)::before { content: "Retention: "; }
+  .fornitori td:nth-child(2):lang(it)::before { content: "Servizio: "; }
+  .fornitori td:nth-child(3):lang(it)::before { content: "Dove: "; }
+  .fornitori td:nth-child(2):lang(en)::before { content: "Service: "; }
+  .fornitori td:nth-child(3):lang(en)::before { content: "Location: "; }
+}
